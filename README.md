@@ -25,7 +25,7 @@ These instructions assume you have the Java Development Kit (JDK 17+) and Git in
 Open your terminal and clone the project using the official URL:
 
 ```bash
-git clone [YOUR_REPOSITORY_URL_HERE]
+git clone https://github.com/github-community-gitam/EPOCH4.0-OOPSiees.git
 cd BankSystemJAVA
 ```
 ### 2. Running the application
